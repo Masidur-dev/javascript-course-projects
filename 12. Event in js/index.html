@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Handling in js</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <h2>Event Listerns:</h2>
+    <div class="container" id="cont">
+
+         <!-- onclick="firstFuncCall()" onclick="secFuncCall()" -->
+
+        <div class="box" id="box-1">box-1</div>    
+        <div class="box" id="box-2" onmouseover="onClickfunc()">box-2</div>
+        <div class="box" id="box-3">box-3</div>
+        <div class="box" id="box-4">box-4</div>
+        <div class="box" id="box-5">box-5</div>
+    </div>
+
+    <br><br>
+
+    <form action="#">
+        <input type="text" onkeypress="keyPressEvent()" onkeyup="onKeyUP()" onkeydown="onKeyDown()" >
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
